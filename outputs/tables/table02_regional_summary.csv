@@ -1,0 +1,22 @@
+region_7,period_cat,perm_mean,perm_median,perm_iqr,share_mean,occ_mean
+Aegean,Pandemic,22143.8,19973.0,3638.0,13.3,20989.6
+Aegean,Post-Pandemic,25695.1,23464.0,8225.0,10.7,19510.6
+Aegean,Pre-Pandemic,30310.4,25628.0,13519.0,14.1,30335.6
+Black Sea,Pandemic,15222.2,15116.0,5103.0,9.1,15341.0
+Black Sea,Post-Pandemic,20793.0,18668.0,8986.0,8.3,13418.8
+Black Sea,Pre-Pandemic,20826.9,19043.0,11998.0,10.7,19714.0
+Central Anatolia,Pandemic,27193.0,25893.0,3074.0,16.1,27246.0
+Central Anatolia,Post-Pandemic,40046.5,35338.0,25427.0,16.0,27412.5
+Central Anatolia,Pre-Pandemic,34720.4,34920.0,23546.0,17.2,37204.9
+Eastern Anatolia,Pandemic,13525.0,13394.0,5484.0,8.1,10286.0
+Eastern Anatolia,Post-Pandemic,19360.0,16291.0,8465.0,7.6,11805.1
+Eastern Anatolia,Pre-Pandemic,9971.7,9025.0,6889.0,5.8,7867.1
+Marmara,Pandemic,48847.3,44544.0,8515.0,28.9,51192.7
+Marmara,Post-Pandemic,73648.9,72924.0,35432.0,30.2,46726.1
+Marmara,Pre-Pandemic,70291.5,56611.0,64481.0,32.4,69994.8
+Mediterranean,Pandemic,23466.1,21226.0,9742.0,14.0,19911.4
+Mediterranean,Post-Pandemic,42529.5,43103.0,22345.0,17.1,25152.4
+Mediterranean,Pre-Pandemic,26560.8,19800.0,18687.0,11.8,23874.1
+Southeastern Anatolia,Pandemic,17750.6,16081.0,4623.0,10.5,10308.8
+Southeastern Anatolia,Post-Pandemic,25508.0,21208.0,17093.0,10.1,15249.9
+Southeastern Anatolia,Pre-Pandemic,15054.9,14905.0,7188.0,8.0,11697.2

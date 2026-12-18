@@ -1,0 +1,4 @@
+Event Window,Quarters,cpi_idx_cum,cpi_idx_qavg,cci_total_idx_cum,cci_total_idx_qavg,cci_total_real_cum,cci_total_real_qavg,cci_total_usd_idx_cum,cci_total_usd_idx_qavg,cci_mat_real_cum,cci_mat_real_qavg,cci_lab_real_cum,cci_lab_real_qavg,fx_usd_cum,fx_usd_qavg,nat_permits_cum,nat_permits_qavg,eq_permits_cum,eq_permits_qavg
+"Aug 2018 FX (2018Q2->Q4, 2Q)",2,14.1,6.8,13.7,6.6,-0.4,-0.2,-10.1,-5.2,3.8,1.9,-10.0,-5.1,26.5,12.5,-22.1,-11.7,-25.4,-13.6
+"Late-2021 FX (2021Q3->22Q1, 2Q)",2,41.0,18.7,62.4,27.4,15.2,7.3,-0.3,-0.2,21.5,10.2,-1.6,-0.8,62.9,27.6,-9.4,-4.8,-1.0,-0.5
+"Feb 2023 EQ (2022Q4->24Q4, 8Q)",8,137.8,11.4,126.6,10.8,-4.7,-0.6,22.2,2.5,-17.3,-2.3,38.1,4.1,85.4,8.0,10.0,1.2,37.5,4.1
